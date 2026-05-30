@@ -1,0 +1,6 @@
+{
+  "name": "LyricType",
+  "description": "Upload a song, get the lyrics, and type along in sync with the music minimal Monkeytype-style UI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
